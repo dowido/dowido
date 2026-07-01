@@ -1,26 +1,30 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=E10600&center=true&vCenter=true&width=650&lines=Donald+Arthur+(Donatello)+%F0%9F%8F%8E%EF%B8%8F;Software+Developer+%7C+Systems+%26+Performance+Engineer;Building+low-latency+architectures...;%22If+it+isn't+optimized%2C+it+isn't+finished.%22" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:E10600,100:0d1117&height=200&section=header&text=DONATELLO&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20Systems%20%26%20Performance%20Engineer&descAlignY=55&descSize=18" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=E10600&center=true&vCenter=true&width=650&lines=Building+low-latency+architectures...;Optimizing+O(n%C2%B2)+down+to+O(n+log+n)...;Profiling+for+the+16.67ms+frame+budget...;%22If+it+isn't+optimized%2C+it+isn't+finished.%22" alt="Typing SVG" />
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=dowido&color=E10600&style=flat-square&label=PROFILE+VIEWS)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](#)
-[![Status](https://img.shields.io/badge/status-optimizing%20systemic%20bottlenecks-success?style=flat-square)](#)
+![Profile Views](https://komarev.com/ghpvc/?username=dowido&color=E10600&style=for-the-badge&label=PROFILE+VIEWS)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
+[![Status](https://img.shields.io/badge/status-optimizing%20systemic%20bottlenecks-E10600?style=for-the-badge)](#)
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:E10600,100:0d1117&height=3&width=100%25" width="100%"/>
 
 </div>
 
----
+<br/>
 
-### 🧬 Professional Philosophy
+## ▸ Professional Philosophy
 
 > *"If it isn't optimized, it isn't finished."*
 
 I look at software through the lens of **performance, resource utilization, and architectural cleanliness** — whether that means profiling rendering pipelines to guarantee smooth frames under the **16.67ms / 60Hz** threshold, or optimizing backend access patterns from **O(n²) → O(1) / O(n log n)**. I build systems designed to scale without breaking a sweat.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:E10600,100:0d1117&height=3&width=100%25" width="100%"/>
 
-### 🛠️ Systems & Engineering Taxonomy
+## ▸ Systems & Engineering Taxonomy
 
 ```yaml
 system_host:     Egerton University (Computer Science)
@@ -31,12 +35,12 @@ engine_runtimes: [JVM, V8, Dart VM, CPython]
 <tr>
 <td valign="top" width="50%">
 
-**⚡ High-Performance Runtimes**
+**◆ High-Performance Runtimes**
 - Kotlin · Java · Dart
 - Python · ES6+ JavaScript
 - SQL
 
-**🌐 Enterprise & Web Systems**
+**◆ Enterprise & Web Systems**
 - Spring Boot (IoC, MVC, Security)
 - Django
 - RESTful API Design
@@ -44,12 +48,12 @@ engine_runtimes: [JVM, V8, Dart VM, CPython]
 </td>
 <td valign="top" width="50%">
 
-**📱 UI & Client-Side Engines**
+**◆ UI & Client-Side Engines**
 - Jetpack Compose
 - React Native · Flutter
 - React (Virtual DOM / Reconciliation)
 
-**🔧 Automation, OS & Low-Level**
+**◆ Automation, OS & Low-Level**
 - ADB (Android Debug Bridge)
 - Linux System Administration
 - Bash · Git / GitHub
@@ -58,12 +62,18 @@ engine_runtimes: [JVM, V8, Dart VM, CPython]
 </tr>
 </table>
 
----
+<div align="center">
 
-### 🚀 Highlighted Engineering Focus Areas
+<img src="https://skillicons.dev/icons?i=kotlin,java,dart,python,js,postgres,spring,django,react,flutter,linux,git,androidstudio,bash&theme=dark" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:E10600,100:0d1117&height=3&width=100%25" width="100%"/>
+
+## ▸ Highlighted Engineering Focus Areas
 
 <details open>
-<summary><b>📱 Client-Side & Mobile Optimization</b></summary>
+<summary><b>◆ Client-Side & Mobile Optimization</b></summary>
 <br/>
 
 - **Native & Cross-Platform Engines** — Building fluid interfaces with Jetpack Compose, React Native, and Flutter, focused on optimized state management and eliminating unnecessary re-renders.
@@ -73,7 +83,7 @@ engine_runtimes: [JVM, V8, Dart VM, CPython]
 </details>
 
 <details open>
-<summary><b>🌐 Scalable Backend Architecture</b></summary>
+<summary><b>◆ Scalable Backend Architecture</b></summary>
 <br/>
 
 - **Robust Frameworks** — Modular, maintainable backends with Spring Boot and rapid, secure APIs with Django.
@@ -82,7 +92,7 @@ engine_runtimes: [JVM, V8, Dart VM, CPython]
 </details>
 
 <details open>
-<summary><b>🏎️ Telemetry & Data Analysis (Off-Screen)</b></summary>
+<summary><b>◆ Telemetry & Data Analysis (Off-Screen)</b></summary>
 <br/>
 
 - Analyzing raw telemetry from **Scuderia Ferrari F1** sessions — speed profiles, throttle/braking dynamics, tire degradation curves.
@@ -90,9 +100,9 @@ engine_runtimes: [JVM, V8, Dart VM, CPython]
 
 </details>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:E10600,100:0d1117&height=3&width=100%25" width="100%"/>
 
-### 🧰 Tech Stack
+## ▸ Tech Stack
 
 <div align="center">
 
@@ -118,9 +128,9 @@ engine_runtimes: [JVM, V8, Dart VM, CPython]
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:E10600,100:0d1117&height=3&width=100%25" width="100%"/>
 
-### 📊 System Telemetry & Metrics
+## ▸ System Telemetry & Metrics
 
 ```bash
 $ neofetch --developer "Donatello"
@@ -145,19 +155,33 @@ target:   16.67ms frame budget | O(n log n) or better
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dowido&show_icons=true&theme=vue-dark&hide_border=true&title_color=E10600&icon_color=E10600&text_color=c9d1d9&bg_color=0d1117)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dowido&layout=compact&theme=vue-dark&hide_border=true&title_color=E10600&text_color=c9d1d9&bg_color=0d1117)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=dowido&show_icons=true&theme=vue-dark&hide_border=true&title_color=E10600&icon_color=E10600&text_color=c9d1d9&bg_color=0d1117" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dowido&layout=compact&theme=vue-dark&hide_border=true&title_color=E10600&text_color=c9d1d9&bg_color=0d1117" />
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=dowido&theme=vue-dark&hide_border=true&ring=E10600&fire=E10600&currStreakLabel=E10600&background=0d1117)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=dowido&theme=vue-dark&hide_border=true&ring=E10600&fire=E10600&currStreakLabel=E10600&background=0d1117" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dowido&theme=react-dark&bg_color=0d1117&color=E10600&line=E10600&point=ffffff&hide_border=true" width="100%"/>
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:E10600,100:0d1117&height=3&width=100%25" width="100%"/>
+
+## ▸ Trophy Case
 
 <div align="center">
 
-### 🏎️ *"Optimized isn't a checkbox. It's the finish line."*
+<img src="https://github-profile-trophy.vercel.app/?username=dowido&theme=darkhub&no-frame=true&column=7&margin-w=8&margin-h=8&title=Commits,Stars,PullRequest,Repositories,Followers,MultiLanguage,Experience" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+## ▸ *"Optimized isn't a checkbox. It's the finish line."*
 
 ![Snake animation](https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:E10600,100:0d1117&height=120&section=footer" width="100%"/>
 
 </div>
